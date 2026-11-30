@@ -1,33 +1,29 @@
 using UnityEngine;
+using TMPro;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-    public GameObject pearlPrefab;
-    public GameObject portalPrefab;
-    public Transform SP1;
-    public Transform SP2;
-    public Transform SP3;
-    public Transform SP4;
-    public Transform SP5;
-    public Transform portalSP;
-
-    void Awake()
+    [SerializeField] TextMeshProUGUI terminalText;
+    [SerializeField] TextMeshProUGUI timeText;
+    int activeTerminal;
+    public GameObject portal;
+    void Start()
     {
-        GameObject newCoin1 = Instantiate(pearlPrefab, SP1.position,
-        SP1.rotation);
-        GameObject newCoin2 = Instantiate(pearlPrefab, SP2.position,
-        SP2.rotation);
-        GameObject newCoin3 = Instantiate(pearlPrefab, SP3.position,
-        SP3.rotation);
-        GameObject newCoin4 = Instantiate(pearlPrefab, SP4.position,
-        SP4.rotation);
-        GameObject newCoin5 = Instantiate(pearlPrefab, SP5.position,
-        SP5.rotation);
+        terminalText.text = "Terminals Opened: " + activeTerminal;
+        portal.SetActive(false);
+    }
+    void Update()
+    {
+        if (activeTerminal == 3)
+        {
+            portal.SetActive(true);
+        }
     }
 
-
-    void SpawnCoin()
+    public void ActivateTerm()
     {
-        
+        activeTerminal++;
     }
+
 }

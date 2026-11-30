@@ -9,10 +9,7 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody>();
     }
-    void Start()
-    {
 
-    }
     // Update is called once per frame
     void Update()
     {
@@ -24,5 +21,7 @@ public class PlayerMovement : MonoBehaviour
     {
         rb.AddForce(moveInput * moveForce, ForceMode.Force);
     }
+
+
 }
 
