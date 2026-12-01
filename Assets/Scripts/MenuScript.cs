@@ -19,6 +19,11 @@ public class MenuScript : MonoBehaviour
         SceneManager.LoadSceneAsync(0);
     }
 
+     public void A_Quit()
+    {
+        Application.Quit();
+    }
+
     public void A_HowtoOpen()
     {
         panel.SetActive(true);

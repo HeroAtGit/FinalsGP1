@@ -2533,6 +2533,7 @@ MonoBehaviour:
   timeText: {fileID: 658387982}
   hpText: {fileID: 631870163}
   terminalActive: 0
+  HP: 10
   portal: {fileID: 978773165}
 --- !u!1 &1215269233
 GameObject:

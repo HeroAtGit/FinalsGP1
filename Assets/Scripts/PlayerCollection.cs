@@ -10,7 +10,7 @@ public class PlayerCollection : MonoBehaviour
 
     float Timer = 100f;
     public int terminalActive = 0;
-    private int HP = 30;
+    public int HP = 30;
     public GameObject portal;
 
     void Start()
