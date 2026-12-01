@@ -1416,7 +1416,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 616383128}
         m_TargetAssemblyTypeName: MenuScript, Assembly-CSharp
-        m_MethodName: A_Play
+        m_MethodName: A_Quit
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
